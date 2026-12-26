@@ -16,3 +16,12 @@ git/.gitconfig-work
 
 # Machine-local Starship theme selection
 starship/.config/starship/current.toml
+
+# Local AI state and the original setup patch
+/.codex/
+/.agents/
+/.claude/
+/AI_Workflow.patch
+**/.env
+**/.env.*
+!**/.env.example

@@ -1,6 +1,9 @@
 # GNU Stow
 
-Each top-level directory is a Stow package. The package layout mirrors `$HOME`.
+Stow packages mirror `$HOME`. Bootstrap and doctor skip hidden directories,
+`ai/`, `docs/`, `examples/` and `scripts/`. Follow the
+[optional AI setup](install.md#optional-ai-setup) for the `ai/` submodule.
+Running `stow ai` would link repository files directly into your home directory.
 
 Example:
 

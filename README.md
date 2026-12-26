@@ -12,6 +12,9 @@ cd ~/dotfiles
 
 Bootstrap installs required tools, prepares local files, stows dotfiles into `$HOME`, and installs mise tools.
 
+For Codex and Claude Code, follow the [optional AI setup](docs/install.md#optional-ai-setup).
+The regular bootstrap works without access to the AI repository.
+
 ## Common Commands
 
 ```bash
@@ -24,6 +27,7 @@ mise run doctor                  # same doctor through mise
 ## Layout
 
 ```text
+ai/            optional ai-config submodule with Codex defaults, CLI and skills
 bash/          shell config
 git/           git config
 tmux/          tmux config
@@ -48,6 +52,7 @@ SSH keys and secrets
 ## Docs
 
 - [Install](docs/install.md)
+- [AI configuration](https://github.com/TheGodZeno/ai-config) and [skill catalog](https://github.com/TheGodZeno/ai-config/blob/main/docs/skills.md)
 - [Tools and mise](docs/tools.md)
 - [Stow](docs/stow.md)
 - [tmux](docs/tmux.md)
