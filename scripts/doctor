@@ -29,6 +29,7 @@ has() {
 stow_packages() {
   find "$ROOT" -mindepth 1 -maxdepth 1 -type d \
     ! -name '.*' \
+    ! -name ai \
     ! -name docs \
     ! -name examples \
     ! -name scripts \
